@@ -1,13 +1,13 @@
 github.com/bsv-blockchain/go-bt/v2 v2.7.6 h1:HeBZIDTUYa3lxOdbIyIPzI33Ly85veS+ylHNNuaF1+E=
 github.com/bsv-blockchain/go-bt/v2 v2.7.6/go.mod h1:/lrTpoMtYLyK5r+VBf1Lb3uED1D2p9IEf5AngesnUE8=
-github.com/bsv-blockchain/go-sdk v1.7.8 h1:iRA9hPXIRxlSD4eTdAwgEZ7DONFMJQRJXsjuY4r62+Y=
-github.com/bsv-blockchain/go-sdk v1.7.8/go.mod h1:amCXCLXrvTHVVMGNKKmCx6xa2NA2aa39RyhQylj8Jko=
+github.com/bsv-blockchain/go-sdk v1.7.9 h1:WD2ifFpgUc75AaV0VfzdV9S227dCsIwoEynYLf+Fw0w=
+github.com/bsv-blockchain/go-sdk v1.7.9/go.mod h1:Rptxx2R6x0ialh11BdoD2Y7jAdS85GsaWh/DxkeY0co=
 github.com/davecgh/go-spew v1.1.2-0.20180830191138-d8f796af33cc h1:U9qPSI2PIWSS1VwoXQT9A3Wy9MM3WgvqSxFWenqJduM=
 github.com/davecgh/go-spew v1.1.2-0.20180830191138-d8f796af33cc/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/google/go-cmp v0.7.0 h1:wk8382ETsv4JYUZwIsn6YpYiWiBsYLSJiTsyBybVuN8=
 github.com/google/go-cmp v0.7.0/go.mod h1:pXiqmnSA92OHEEa9HXL2W4E7lf9JzCmGVUdgjX3N/iU=
-github.com/mrz1836/go-whatsonchain v1.3.1 h1:XPk44Du+MmhxpqEyvVrenIraD+HvT72OuD+GDv1r8F0=
-github.com/mrz1836/go-whatsonchain v1.3.1/go.mod h1:SAMQltVzWjjBSSIM9KBoLRTFuv9fIrejyEUK95qPDZI=
+github.com/mrz1836/go-whatsonchain v1.4.0 h1:dUIQB8F8gwim8fUjdjdq6eSJ/ii0XAFVG32KEEyIUMc=
+github.com/mrz1836/go-whatsonchain v1.4.0/go.mod h1:SAMQltVzWjjBSSIM9KBoLRTFuv9fIrejyEUK95qPDZI=
 github.com/pkg/errors v0.9.1 h1:FEBLx1zS214owpjy7qsBeixbURkuhQAwrK5UwLGTwt4=
 github.com/pkg/errors v0.9.1/go.mod h1:bwawxfHBFNV+L2hUp1rHADufV3IMtnDRdf1r5NINEl0=
 github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=
