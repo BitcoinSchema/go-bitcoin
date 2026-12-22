@@ -1,7 +1,7 @@
-github.com/bsv-blockchain/go-bt/v2 v2.7.7 h1:k8dklzgk7rl6tZjS29mTdZ1hYWE0/LPRXmZPJsAbiNo=
-github.com/bsv-blockchain/go-bt/v2 v2.7.7/go.mod h1:mUyiXeb6TOIiTWJxun2xiQP1m02Ts2HYsJA2Ogky/eQ=
-github.com/bsv-blockchain/go-sdk v1.7.12 h1:vHSCmVfRS9A37WQhB2rt1XNXxjdyxyEvezTWYrV67Xo=
-github.com/bsv-blockchain/go-sdk v1.7.12/go.mod h1:SWSL3PVX9LhH8/z4est2yq41PESE28jPS2pxA4osxaw=
+github.com/bsv-blockchain/go-bt/v2 v2.7.8 h1:OvdgarAKBqi0221qS0tnFBnXgxvsobpuSn9GgUakDlE=
+github.com/bsv-blockchain/go-bt/v2 v2.7.8/go.mod h1:cLvLQbS68sNZg825InyEAuV5CWS0ntqWp3R/wPagHSw=
+github.com/bsv-blockchain/go-sdk v1.7.14 h1:i6h4ckkwOH4Oeli/ss7P1iLJnME2cNUjq9lzsU+PeJo=
+github.com/bsv-blockchain/go-sdk v1.7.14/go.mod h1:9PMKJbcFWzVvA0yYXMubePuqEIwCozCjAPYTxqHCDoQ=
 github.com/davecgh/go-spew v1.1.2-0.20180830191138-d8f796af33cc h1:U9qPSI2PIWSS1VwoXQT9A3Wy9MM3WgvqSxFWenqJduM=
 github.com/davecgh/go-spew v1.1.2-0.20180830191138-d8f796af33cc/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/google/go-cmp v0.7.0 h1:wk8382ETsv4JYUZwIsn6YpYiWiBsYLSJiTsyBybVuN8=
@@ -14,9 +14,9 @@ github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWD
 github.com/stretchr/testify v1.12.1/go.mod h1:MDEgiDPPsNp5cuIrHPPCyornHKgEVbtFUmoNlxoYthg=
 go.yaml.in/yaml/v3 v3.0.6 h1:zcDfvjXEqTQmpjniUBLc91xYJMB2c4QOFxEF/LCEckM=
 go.yaml.in/yaml/v3 v3.0.6/go.mod h1:HVTZu1O7/Vkt2N+BFy8Zza+lnLsABggaTM2ZpNIGuKg=
-golang.org/x/crypto v0.60.0 h1:ZZMKc4TJTB73XU6H3cfAlI5bOWTnn47DUwAop52Vv/I=
-golang.org/x/crypto v0.60.0/go.mod h1:NhOHI5RBk/SM9yMD4GtHS6kNo+dnvAWYDXffMinM6+U=
-golang.org/x/text v0.44.0 h1:YItdp/mQNGnsmrgpcdA5yQ3bnRxCfo/Tj/iByGW9GGo=
-golang.org/x/text v0.44.0/go.mod h1:S4FR1waQ9LbjQTls97SyRjDaUUVkaM+cXwwuG/G+MwY=
+golang.org/x/crypto v0.61.0 h1:+NM0C+V6ik1W6g+IfnOCluS/oMe9xRcsUPWL5QRmLqU=
+golang.org/x/crypto v0.61.0/go.mod h1:TGXmdml0XUWQoOrnHpTCpkjJrNiVRC+uPNmK7V7E5Zs=
+golang.org/x/text v0.45.0 h1:cld7bVBlRl50y3P0xk8sJHwwJGrV9w1Nl2dBJV9SHvs=
+golang.org/x/text v0.45.0/go.mod h1:HyjXI45nxFL2/k49Jgo8aVuS9htpab6JRFtRaNntmaU=
 google.golang.org/protobuf v1.36.12 h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=
 google.golang.org/protobuf v1.36.12/go.mod h1:HTf+CrKn2C3g5S8VImy6tdcUvCska2kB7j23XfzDpco=
